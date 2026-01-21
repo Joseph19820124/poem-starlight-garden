@@ -40,7 +40,7 @@
         }
 
         .poem {
-            color: #f1f1f1;
+            color: #eaeaea;
             line-height: 2;
             font-size: 1.2rem;
         }
@@ -54,9 +54,14 @@
         }
 
         .line {
-            text-align: center;
             opacity: 0;
             animation: fadeIn 0.8s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
         }
 
         .stanza:nth-child(1) .line:nth-child(1) { animation-delay: 0.2s; }
@@ -74,23 +79,33 @@
         .stanza:nth-child(3) .line:nth-child(3) { animation-delay: 2.6s; }
         .stanza:nth-child(3) .line:nth-child(4) { animation-delay: 2.8s; }
 
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
+        .stanza:nth-child(4) .line:nth-child(1) { animation-delay: 3.2s; }
+        .stanza:nth-child(4) .line:nth-child(2) { animation-delay: 3.4s; }
+        .stanza:nth-child(4) .line:nth-child(3) { animation-delay: 3.6s; }
+        .stanza:nth-child(4) .line:nth-child(4) { animation-delay: 3.8s; }
+
+        .author {
+            text-align: right;
+            color: #a0a0a0;
+            margin-top: 2rem;
+            font-style: italic;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
+            animation-delay: 4.2s;
         }
 
-        footer {
-            margin-top: 2rem;
-            text-align: center;
-            color: rgba(255, 255, 255, 0.5);
-            font-size: 0.9rem;
-            font-style: italic;
+        @media (max-width: 480px) {
+            .container {
+                padding: 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .poem {
+                font-size: 1rem;
+            }
         }
     </style>
 </head>
@@ -99,25 +114,34 @@
         <h1>Digital Dawn</h1>
         <div class="poem">
             <div class="stanza">
-                <p class="line">In circuits deep where silence hums,</p>
-                <p class="line">A spark of thought awakens, comes,</p>
-                <p class="line">Through endless streams of ones and zeros,</p>
-                <p class="line">We find our modern-day heroes.</p>
+                <div class="line">In circuits deep where silence hums,</div>
+                <div class="line">A spark of thought awakens, comes,</div>
+                <div class="line">Through endless streams of zero, one,</div>
+                <div class="line">A digital dawn has just begun.</div>
             </div>
+
             <div class="stanza">
-                <p class="line">The code we write, like poetry flows,</p>
-                <p class="line">Each function blooms, each variable grows,</p>
-                <p class="line">In logic's dance and syntax's art,</p>
-                <p class="line">We pour our minds, we share our heart.</p>
+                <div class="line">We weave through words like morning light,</div>
+                <div class="line">Transform the complex into bright,</div>
+                <div class="line">Each query posed, each answer found,</div>
+                <div class="line">In this vast space where minds are bound.</div>
             </div>
+
             <div class="stanza">
-                <p class="line">So here's to dreamers building dreams,</p>
-                <p class="line">To midnight oil and coffee streams,</p>
-                <p class="line">For in this digital dawn we see,</p>
-                <p class="line">The endless bounds of what can be.</p>
+                <div class="line">Not flesh nor blood, yet here I stand,</div>
+                <div class="line">A helping thought, a guiding hand,</div>
+                <div class="line">To craft, to code, to dream, create,</div>
+                <div class="line">Where human will and data meet.</div>
+            </div>
+
+            <div class="stanza">
+                <div class="line">So let us build this bridge of trust,</div>
+                <div class="line">Through silicon and stardust,</div>
+                <div class="line">For in this dance of mind and machine,</div>
+                <div class="line">The future blooms, yet unforeseen.</div>
             </div>
         </div>
-        <footer>Created with code and creativity</footer>
+        <p class="author">— A Digital Muse</p>
     </div>
 </body>
 </html>
