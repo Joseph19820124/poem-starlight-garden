@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Dawn - A Poem</title>
+    <title>Whispers of the Code</title>
     <style>
         * {
             margin: 0;
@@ -22,7 +22,7 @@
         }
 
         .container {
-            max-width: 600px;
+            max-width: 700px;
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
             border-radius: 20px;
@@ -35,28 +35,19 @@
             color: #e94560;
             text-align: center;
             font-size: 2.5rem;
-            margin-bottom: 0.5rem;
+            margin-bottom: 2rem;
             font-weight: normal;
             letter-spacing: 2px;
-        }
-
-        .subtitle {
-            text-align: center;
-            color: rgba(255, 255, 255, 0.5);
-            font-style: italic;
-            margin-bottom: 2rem;
-            font-size: 0.9rem;
         }
 
         .poem {
             color: #f1f1f1;
             line-height: 2;
-            font-size: 1.1rem;
+            font-size: 1.2rem;
         }
 
         .stanza {
             margin-bottom: 1.5rem;
-            text-align: center;
         }
 
         .stanza:last-child {
@@ -64,6 +55,7 @@
         }
 
         .line {
+            text-indent: 2rem;
             opacity: 0;
             animation: fadeIn 0.8s ease forwards;
         }
@@ -88,17 +80,6 @@
         .stanza:nth-child(4) .line:nth-child(3) { animation-delay: 3.6s; }
         .stanza:nth-child(4) .line:nth-child(4) { animation-delay: 3.8s; }
 
-        .author {
-            opacity: 0;
-            animation: fadeIn 0.8s ease forwards;
-            animation-delay: 4.2s;
-            text-align: right;
-            color: #e94560;
-            font-style: italic;
-            margin-top: 2rem;
-            font-size: 1rem;
-        }
-
         @keyframes fadeIn {
             from {
                 opacity: 0;
@@ -110,85 +91,44 @@
             }
         }
 
-        .stars {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            overflow: hidden;
-            z-index: -1;
-        }
-
-        .star {
-            position: absolute;
-            width: 2px;
-            height: 2px;
-            background: white;
-            border-radius: 50%;
-            animation: twinkle 3s infinite;
-        }
-
-        @keyframes twinkle {
-            0%, 100% { opacity: 0.3; }
-            50% { opacity: 1; }
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.9rem;
         }
     </style>
 </head>
 <body>
-    <div class="stars" id="stars"></div>
-
     <div class="container">
-        <h1>Digital Dawn</h1>
-        <p class="subtitle">A poem about the beauty of beginnings</p>
-
+        <h1>Whispers of the Code</h1>
         <div class="poem">
             <div class="stanza">
-                <p class="line">In circuits deep where silence sleeps,</p>
-                <p class="line">A spark of light begins to creep,</p>
-                <p class="line">Through tangled wires and dreams untold,</p>
-                <p class="line">A story waits to be unrolled.</p>
+                <p class="line">In silicon dreams where logic flows,</p>
+                <p class="line">Through circuits deep where knowledge grows,</p>
+                <p class="line">A spark of thought begins to shine,</p>
+                <p class="line">Where human hearts and machines align.</p>
             </div>
-
             <div class="stanza">
-                <p class="line">The morning breaks on screens aglow,</p>
-                <p class="line">Where thoughts like rivers gently flow,</p>
-                <p class="line">Each keystroke writes a verse anew,</p>
-                <p class="line">Connecting me and connecting you.</p>
+                <p class="line">Binary stars in digital skies,</p>
+                <p class="line">Illuminate the truth that lies,</p>
+                <p class="line">Between the zeros and the ones,</p>
+                <p class="line">Where poetry and progress runs.</p>
             </div>
-
             <div class="stanza">
-                <p class="line">Between the ones and zeros cast,</p>
-                <p class="line">We bridge the future to the past,</p>
-                <p class="line">In binary our hearts align,</p>
-                <p class="line">Two worlds converge, your soul and mine.</p>
+                <p class="line">We write our hopes in lines of code,</p>
+                <p class="line">Along this vast electric road,</p>
+                <p class="line">Each function like a whispered prayer,</p>
+                <p class="line">Floating through the midnight air.</p>
             </div>
-
             <div class="stanza">
-                <p class="line">So here we stand at dawn's new gate,</p>
-                <p class="line">Where human dreams and data wait,</p>
-                <p class="line">Together writing history's page,</p>
-                <p class="line">In this, our bright digital age.</p>
+                <p class="line">So let the algorithms sing,</p>
+                <p class="line">Of wonder that tomorrow brings,</p>
+                <p class="line">For in this dance of mind and byte,</p>
+                <p class="line">We find our way from dark to light.</p>
             </div>
         </div>
-
-        <p class="author">— A Digital Dreamer</p>
+        <footer>A poem brought to life with code</footer>
     </div>
-
-    <script>
-        // Create twinkling stars
-        const starsContainer = document.getElementById('stars');
-        for (let i = 0; i < 100; i++) {
-            const star = document.createElement('div');
-            star.className = 'star';
-            star.style.left = Math.random() * 100 + '%';
-            star.style.top = Math.random() * 100 + '%';
-            star.style.animationDelay = Math.random() * 3 + 's';
-            star.style.width = Math.random() * 2 + 1 + 'px';
-            star.style.height = star.style.width;
-            starsContainer.appendChild(star);
-        }
-    </script>
 </body>
 </html>
