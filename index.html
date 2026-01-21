@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Code We Write</title>
+    <title>Digital Dawn - A Poem</title>
     <style>
         * {
             margin: 0;
@@ -18,89 +18,106 @@
             align-items: center;
             background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
             font-family: 'Georgia', serif;
-            color: #e8e8e8;
             padding: 2rem;
         }
 
         .container {
             max-width: 600px;
-            text-align: center;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 2rem;
-            color: #e94560;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-        }
-
-        .poem {
             background: rgba(255, 255, 255, 0.05);
             backdrop-filter: blur(10px);
             border-radius: 20px;
             padding: 3rem;
-            border: 1px solid rgba(255, 255, 255, 0.1);
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
-        .poem p {
-            font-size: 1.2rem;
+        h1 {
+            color: #e94560;
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .poem {
+            color: #f1f1f1;
             line-height: 2;
-            margin-bottom: 1.5rem;
-            font-style: italic;
+            font-size: 1.2rem;
         }
 
-        .poem p:last-child {
+        .stanza {
+            margin-bottom: 1.5rem;
+        }
+
+        .stanza:last-child {
             margin-bottom: 0;
         }
 
-        .author {
-            margin-top: 2rem;
-            font-size: 0.9rem;
-            color: #a0a0a0;
+        .line {
+            text-align: center;
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
         }
 
-        @media (max-width: 480px) {
-            h1 {
-                font-size: 1.8rem;
-            }
+        .stanza:nth-child(1) .line:nth-child(1) { animation-delay: 0.2s; }
+        .stanza:nth-child(1) .line:nth-child(2) { animation-delay: 0.4s; }
+        .stanza:nth-child(1) .line:nth-child(3) { animation-delay: 0.6s; }
+        .stanza:nth-child(1) .line:nth-child(4) { animation-delay: 0.8s; }
 
-            .poem {
-                padding: 1.5rem;
-            }
+        .stanza:nth-child(2) .line:nth-child(1) { animation-delay: 1.2s; }
+        .stanza:nth-child(2) .line:nth-child(2) { animation-delay: 1.4s; }
+        .stanza:nth-child(2) .line:nth-child(3) { animation-delay: 1.6s; }
+        .stanza:nth-child(2) .line:nth-child(4) { animation-delay: 1.8s; }
 
-            .poem p {
-                font-size: 1rem;
+        .stanza:nth-child(3) .line:nth-child(1) { animation-delay: 2.2s; }
+        .stanza:nth-child(3) .line:nth-child(2) { animation-delay: 2.4s; }
+        .stanza:nth-child(3) .line:nth-child(3) { animation-delay: 2.6s; }
+        .stanza:nth-child(3) .line:nth-child(4) { animation-delay: 2.8s; }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
             }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        footer {
+            margin-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+            font-style: italic;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>The Code We Write</h1>
+        <h1>Digital Dawn</h1>
         <div class="poem">
-            <p>
-                In lines of logic, dreams take flight,<br>
-                Through darkened screens that glow so bright,<br>
-                We craft our worlds with keystrokes light,<br>
-                And turn our visions into sight.
-            </p>
-            <p>
-                Each function holds a purpose true,<br>
-                Each variable a thought brand new,<br>
-                The bugs we chase, the tests we grew,<br>
-                Are stories only coders knew.
-            </p>
-            <p>
-                So here we sit, through day and night,<br>
-                Our coffee cold, our spirits bright,<br>
-                For in each bug we learn to fight,<br>
-                And find the beauty in the byte.
-            </p>
-            <div class="author">
-                — A poem for those who create with code
+            <div class="stanza">
+                <p class="line">In circuits deep where silence hums,</p>
+                <p class="line">A spark of thought awakens, comes,</p>
+                <p class="line">Through endless streams of ones and zeros,</p>
+                <p class="line">We find our modern-day heroes.</p>
+            </div>
+            <div class="stanza">
+                <p class="line">The code we write, like poetry flows,</p>
+                <p class="line">Each function blooms, each variable grows,</p>
+                <p class="line">In logic's dance and syntax's art,</p>
+                <p class="line">We pour our minds, we share our heart.</p>
+            </div>
+            <div class="stanza">
+                <p class="line">So here's to dreamers building dreams,</p>
+                <p class="line">To midnight oil and coffee streams,</p>
+                <p class="line">For in this digital dawn we see,</p>
+                <p class="line">The endless bounds of what can be.</p>
             </div>
         </div>
+        <footer>Created with code and creativity</footer>
     </div>
 </body>
 </html>
